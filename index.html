@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sales and Profit Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Sales and profit dashboard</h1>
+<div class="mute" id="status">Loading…</div>
+</header>
+<main id="load">
+<div class="box"><h2>Loading sales data…</h2><p id="err" class="bad" role="alert"></p></div></main>
+<div id="app" hidden>
+<div id="bar">
+<div class="row" id="filters"></div>
+<div class="row" id="chips" style="margin-top:8px"></div>
+<nav class="row tabs" id="tabs"></nav></div>
+<main id="view"></main></div>
+<script src="libraries.js"></script>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body></html>
